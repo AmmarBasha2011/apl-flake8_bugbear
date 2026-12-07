@@ -1,0 +1,20 @@
+{
+  "name": "flake8_bugbear",
+  "package": "flake8-bugbear",
+  "version": "1.0.0",
+  "title": "مكتبة flake8_bugbear — مكتبة bugbear للغة APL للغة APL",
+  "description": "مكتبة bugbear للغة APL. كلمات عربية للغة APL تلف حزمة bugbear.",
+  "entry": "flake8_bugbear_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "flake8-bugbear"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flake8_bugbear"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flake8_bugbear"
+}
