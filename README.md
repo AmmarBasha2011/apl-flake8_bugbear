@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة flake8_bugbear للغة APL
 
 مكتبة bugbear للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `bugbear`.
